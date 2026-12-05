@@ -1,0 +1,2 @@
+SYNAPTIC HORIZON — prototipo 1
+Abre index.html junto con style.css, app.js y la carpeta assets. Para GitHub Pages, sube todos esos archivos a la raíz del repositorio, Settings > Pages > Deploy from a branch > main / root. Los artículos se editan en app.js. Las imágenes son recortes del boceto conceptual; reemplazar por ilustraciones limpias antes del lanzamiento. Los textos son muestras editoriales, no noticias verificadas. Suscripciones aún no conectadas. No se ha publicado ni probado en Safari.
