@@ -1,5 +1,5 @@
 import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
-export const db=createClient('https://uskgwcqgbxvesdqxhfrj.supabase.co','sb_publishable_y_bB0KJaOOE4Gtn-PuF6nA_m5OAvIAB');
+export const db=createClient('https://tdamegihnfgwlngbtroq.supabase.co','sb_publishable_OJpHlKp4Rrpak--UBv_M3Q_ruI8wfGs');
 const hub=document.getElementById('code-hub');const $=id=>hub.querySelector('#'+(id==='search'?'hub-search':id));let user=null,tab='public',editing=null,lang=localStorage.getItem('sh-lang')==='en'?'en':'es',limit=20,request=0;
 const tr=(es,en)=>lang==='es'?es:en;const status=s=>$('status').textContent=s;const check=r=>{if(r.error)throw r.error;return r.data};const run=fn=>async e=>{e?.preventDefault();try{await fn(e)}catch(err){status(err.message||String(err))}};
 function translate(){hub.querySelectorAll('[data-es]').forEach(x=>x.textContent=x.dataset[lang]);$('search').placeholder=tr('Buscar proyectos','Search projects')}
