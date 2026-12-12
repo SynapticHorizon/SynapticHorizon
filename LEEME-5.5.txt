@@ -1,0 +1,7 @@
+Synaptic Horizon 5.5 — Code Hub Professional
+1. Subir únicamente code-hub-professional.js a Development.
+2. En index.html agregar antes de </head>:
+<script type="module" src="code-hub-professional.js?v=55"></script>
+3. Commit y esperar despliegue. Probar biblioteca, nuevo proyecto, edición, cuenta, favoritos e idioma.
+No reemplaza archivos existentes ni requiere SQL. Los detalles de repositorio, descarga e instalación se editan en la biblioteca después de guardar un proyecto, según el flujo 5.4. No cambia permisos ni publica proyectos de prueba.
+Para revertir, quitar la línea del script de index.html.

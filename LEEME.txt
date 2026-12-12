@@ -1,0 +1,10 @@
+SYNAPTIC HORIZON 5.0 — Professional Edition / actualización incremental
+1. En GitHub, rama Development, sube professional.css y professional.js a la raíz (junto a index.html).
+2. Edita index.html. Inmediatamente antes de </head>, añade estas dos etiquetas:
+<link rel="stylesheet" href="professional.css?v=50">
+<script type="module" src="professional.js?v=50"></script>
+3. Guarda (Commit changes) en Development. No reemplaces los otros archivos.
+4. Prueba en una vista previa de Development antes de fusionar con main. GitHub Pages puede estar configurado para publicar solamente main.
+Comprueba: inicio, Featured Code, cambio ES/EN, categorías, noticias, eventos, login, recuperación y panel editorial. Featured Code muestra hasta cuatro proyectos públicos recientes; no inventa proyectos. Si no hay proyectos, muestra un estado vacío.
+Reversión: elimina las dos etiquetas de index.html. Los archivos adicionales pueden permanecer sin efecto.
+No se modifica Supabase ni se introducen credenciales. No se incluyen todavía las bibliotecas de IA ni monetización.
