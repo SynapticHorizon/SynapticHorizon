@@ -13,3 +13,5 @@
 #categories button.sh-section-tile:hover,#categories button.sh-section-tile:focus-visible,#categories button.sh-section-tile:active{border-color:#c3a0ff;box-shadow:0 0 16px #9b54ed55,inset 0 0 14px #8b42ed22;}
 @media(max-width:600px){#categories button.sh-section-tile{min-height:108px;gap:9px}#categories .sh-section-icon{width:32px;height:32px}}
 @media(prefers-reduced-motion:reduce){#categories button.sh-section-tile{transition:none}}
+
+.ed-tickets{margin:16px 0 8px}.ed-tickets h4{margin:0 0 10px}.ed-ticket-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}.ed-ticket-pass{display:flex;flex-direction:column;gap:8px;border:1px solid #51436d;border-radius:12px;padding:14px;background:#0b101d}.ed-ticket-pass .ed-ticket-price{font-size:1.45rem;font-weight:700;color:#eef0ff;margin:4px 0}.ed-ticket-pass a{display:block;margin-top:auto;padding:10px 12px;border-radius:24px;background:#e9e4ff;color:#151027;text-align:center;text-decoration:none;font-weight:600}.ed-ticket-pass a:focus-visible{outline:3px solid #8fd9ff;outline-offset:3px}.ed-tickets>small{display:block;margin-top:10px;color:#b7b4cc}
